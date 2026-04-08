@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  ConstructionBot.Domain -> /app/ConstructionBot/ConstructionBot.Domain/bin/Debug/net10.0/ConstructionBot.Domain.dll
+  ConstructionBot.Application -> /app/ConstructionBot/ConstructionBot.Application/bin/Debug/net10.0/ConstructionBot.Application.dll
+  ConstructionBot.Tests -> /app/ConstructionBot/ConstructionBot.Tests/bin/Debug/net10.0/ConstructionBot.Tests.dll
+Test run for /app/ConstructionBot/ConstructionBot.Tests/bin/Debug/net10.0/ConstructionBot.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 248 ms - ConstructionBot.Tests.dll (net10.0)

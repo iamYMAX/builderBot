@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ConstructionBot.Api/ConstructionBot.Api.csproj" />
+  <Project Path="ConstructionBot.Application/ConstructionBot.Application.csproj" />
+  <Project Path="ConstructionBot.Domain/ConstructionBot.Domain.csproj" />
+  <Project Path="ConstructionBot.Infrastructure/ConstructionBot.Infrastructure.csproj" />
+  <Project Path="ConstructionBot.Tests/ConstructionBot.Tests.csproj" />
+</Solution>
